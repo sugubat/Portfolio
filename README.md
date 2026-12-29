@@ -6,6 +6,8 @@ I find where daily work breaks, fix it with the tools a company already has, and
 
 This page is a case study of one role: **Operations and Business Development Coordinator** at an international recruitment company, August to December 2026.
 
+**Prefer slides?** [See the case study in 21 slides](https://claude.ai/artifact/RSfFe4bG3FvSfSpee5tWcU)
+
 ## In 30 seconds
 
 - **The problem.** Candidate data lived in spreadsheets and daily work ran over chat. It was hard to know what was up to date and who had done what.
