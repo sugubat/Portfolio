@@ -13,6 +13,16 @@ This page is a case study of one role: **Operations and Business Development Coo
 - **What I had.** Microsoft 365 tools the company already paid for. No extra software budget, no developer, and only part of the admin rights.
 - **The time.** Four months. The largest project took eight weeks, at 10 to 20 hours a week, next to my daily job.
 
+## The numbers
+
+| Number | What it means |
+|---|---|
+| **4 weeks** | From my first day to daily reporting live in the first two offices |
+| **1,502 placements and 2,170 documents** | Held in one shared system when I closed the project |
+| **About 210 hours a year** | What the old manual process cost, estimated from tasks I timed |
+| **95 instead of 133** | A planning total I found to be wrong, because a formula missed the last rows |
+| **From about 10% to about 45%** | Scheduled shifts with a clock-in, four days apart (small sample) |
+
 **Hiring for a specific role? Start here.**
 
 | Role | What to read |
