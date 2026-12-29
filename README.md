@@ -26,7 +26,7 @@ This page is a case study of one role: **Operations and Business Development Coo
 
 **Find where it really breaks → list the limits → pick the smallest fix that works → test it safely → write down what worked and what did not.**
 
-- **Measure before building.** I timed real tasks and counted how often they happened. Filing documents took about as long as all the spreadsheet work together. I had been improving the cheaper half, so I changed my plan.
+- **Measure before building.** I timed real tasks and counted how often they happened. Filing documents took about as long as all the spreadsheet work together. The whole chain cost roughly 210 hours a year. I had been improving the cheaper half, so I changed my plan.
 - **Make silence visible.** A missing report looks the same as a quiet day. So my system adds a line that says "no report".
 - **Do not guess.** When two records might be the same, I keep both and flag them. Someone can fix a visible duplicate. A wrong merge stays hidden.
 
@@ -36,7 +36,7 @@ This page is a case study of one role: **Operations and Business Development Coo
 
 *Ran next to the old workbook until I left.*
 
-**Problem.** All candidate data sat in one large workbook. Statuses were typed by hand, some meaning existed only as cell colour, and searches failed because of hidden spaces in names.
+**Problem.** All candidate data sat in one large workbook. Statuses were typed by hand, some meaning existed only as cell colour, and searches failed because of hidden spaces in names. 639 of 1,233 rows carried meaning in cell colour alone, and one planning total showed 95 when the real number was 133.
 
 **My thinking.** The team could not stop working, so the new system had to run next to the old one. If both could change the same data, they would overwrite each other. So I let data move in one direction only.
 
@@ -57,7 +57,7 @@ flowchart LR
 
 **Resources and time.** SharePoint, Excel, and scripts written with AI. Eight weeks, 10 to 20 hours a week.
 
-**Result.** One shared place to find a candidate, their status and their documents.
+**Result.** One shared place to find a candidate, their status and their documents. At closing it held 1,502 placements and 2,170 documents.
 
 **What I would do differently.** Measure first, not three weeks in. I also never measured the time the new system saved, so I do not claim any.
 
@@ -77,7 +77,7 @@ flowchart LR
 
 **Resources and time.** Teams Shifts, Microsoft Forms, Power Automate and SharePoint, at no extra cost. Live in the first two offices four weeks after I joined.
 
-**Result.** One record per person per day, instead of a search through chat.
+**Result.** One record per person per day, instead of a search through chat. Clock-ins rose from about 10% to about 45% of scheduled shifts between two checks four days apart. It was a small sample.
 
 ### 3. Safer file sharing
 
