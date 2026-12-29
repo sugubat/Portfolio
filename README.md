@@ -2,6 +2,8 @@
 
 **Operations, process automation and Microsoft 365** | Cluj-Napoca, Romania
 
+**Contact:** [lemian.raul@gmail.com](mailto:lemian.raul@gmail.com)
+
 I find where daily work breaks, fix it with the tools a company already has, and write it down so others can run it without me.
 
 This page is a case study of one role: **Operations and Business Development Coordinator** at an international recruitment company, August to December 2026.
