@@ -1,116 +1,142 @@
-# Raul Lemian: operations portfolio
+# Raul Lemian
 
-Operations professional based in Cluj-Napoca, Romania. I fix the processes around the work: I find where they break, build something simple with the tools a company already has, and document it so other people can run it without me.
+**Operations, process automation and Microsoft 365** | Cluj-Napoca, Romania
 
-This page covers one role: **Operations and Business Development Coordinator, August to December 2026**, at an international recruitment company.
+I find where daily work breaks, fix it with the tools a company already has, and write it down so others can run it without me.
 
-**How to read it.** Everything is described at the level of method. Company, partner and staff names, prices, volumes and internal details are left out on purpose. Where something was a pilot, a draft or unfinished, it says so.
+This page is a case study of one role: **Operations and Business Development Coordinator** at an international recruitment company, August to December 2026.
 
-## Main project
+## In 30 seconds
 
-### Moving a candidate pipeline out of spreadsheets
-**Status: ran alongside the old workbook until I left. Time saved was never measured**
+- **The problem.** Candidate data lived in spreadsheets and daily work ran over chat. It was hard to know what was up to date and who had done what.
+- **What I did.** Moved the data into one shared system, set up daily reporting for remote offices, made file sharing safer, and coordinated the opening of a company abroad.
+- **What I had.** Microsoft 365 tools the company already paid for. No extra software budget, no developer, and only part of the admin rights.
+- **The time.** Four months. The largest project took eight weeks, at 10 to 20 hours a week, next to my daily job.
 
-Moved a recruitment pipeline from one large workbook into SharePoint, while the team kept working as usual.
+**Hiring for a specific role? Start here.**
 
-- Kept data moving one way only, from the workbook into SharePoint, so the two could not overwrite each other.
-- Put the most sensitive data in a separate restricted list, because hiding a column in SharePoint does not protect it.
-- Used import scripts that run as a test by default, back up first, and log exceptions instead of guessing.
-- Timed the old process partway through, which changed what I worked on next. Next time I would measure first.
-- Kept a written log of decisions, including the options I rejected and why.
+| Role | What to read |
+|---|---|
+| Operations manager | [Project 1](#1-moving-a-candidate-pipeline-out-of-spreadsheets) and [Project 4](#4-opening-a-company-abroad) |
+| Technical account manager | [Project 2](#2-daily-reporting-for-remote-offices): how I traced a fault that looked technical and was not |
+| Executive assistant | [Project 4](#4-opening-a-company-abroad): several providers and open questions handled in parallel |
+| Microsoft 365 and automation | [Project 1](#1-moving-a-candidate-pipeline-out-of-spreadsheets), [Project 2](#2-daily-reporting-for-remote-offices) and [Project 3](#3-safer-file-sharing) |
 
-Scripts written with AI assistance.
+## How I think
 
-`SharePoint Online` `PnP PowerShell` `Python` `Excel`
+**Find where it really breaks → list the limits → pick the smallest fix that works → test it safely → write down what worked and what did not.**
 
-## Automation and systems
+- **Measure before building.** I timed real tasks and counted how often they happened. Filing documents took about as long as all the spreadsheet work together. I had been improving the cheaper half, so I changed my plan.
+- **Make silence visible.** A missing report looks the same as a quiet day. So my system adds a line that says "no report".
+- **Do not guess.** When two records might be the same, I keep both and flag them. Someone can fix a visible duplicate. A wrong merge stays hidden.
 
-### Attendance and daily reporting
-**Status: live when I left**
+## Main projects
 
-Replaced chat check-ins and a spreadsheet with one record per person per day.
+### 1. Moving a candidate pipeline out of spreadsheets
 
-- Kept two questions apart: when and where someone worked, and what they worked on. Each one has its own tool.
-- Joined the two in a single list through automated flows.
-- Fixed a time zone fault that filed late-night reports under the wrong day.
+*Ran next to the old workbook until I left.*
 
-`Microsoft Teams Shifts` `Microsoft Forms` `Power Automate` `SharePoint`
+**Problem.** All candidate data sat in one large workbook. Statuses were typed by hand, some meaning existed only as cell colour, and searches failed because of hidden spaces in names.
 
-### Lead pipeline tracker
-**Status: in use when I left**
+**My thinking.** The team could not stop working, so the new system had to run next to the old one. If both could change the same data, they would overwrite each other. So I let data move in one direction only.
 
-Rebuilt a lead spreadsheet that people avoided into a single sheet with one row per lead.
+```mermaid
+flowchart LR
+    A["Old workbook<br/>still in use"] --> B["Dated<br/>copy"]
+    B --> C["Clean<br/>and check"]
+    C --> D["A person<br/>reviews"]
+    D --> E["Backup"]
+    E --> F["New system<br/>in SharePoint"]
+    F -. "never writes back" .-> A
+```
 
-- Agreed the status list with the person who fills it in, by offering real options to choose from.
-- Added automatic follow-up flags and a built-in guide.
-- During the migration, flagged every old row that could not be mapped with confidence, instead of guessing.
+**What I did**
+- Set the rules for cleaning the data, and logged every unclear row instead of guessing.
+- Kept the most sensitive data in a separate restricted list, because hiding a column in SharePoint does not protect it.
+- Wrote down more than 50 decisions, each with the reason and the option I rejected.
 
-`Excel` `data validation` `conditional formatting`
+**Resources and time.** SharePoint, Excel, and scripts written with AI. Eight weeks, 10 to 20 hours a week.
 
-### Document data extraction
-**Status: pilot, never went live**
+**Result.** One shared place to find a candidate, their status and their documents.
 
-Tested whether document AI could replace retyping data from scanned documents.
+**What I would do differently.** Measure first, not three weeks in. I also never measured the time the new system saved, so I do not claim any.
 
-- Decided document type by document type what was worth automating, and what was not.
-- Costed low, medium and high scenarios from public list prices.
-- Set up the environment and built a first version of the classifier.
+### 2. Daily reporting for remote offices
 
-`Azure AI Document Intelligence` `Power Automate`
+*In daily use when I left.*
 
-## IT and security
+**Problem.** Offices in different countries reported over chat. There was no reliable record of who had started work or what had been done.
 
-### External file sharing
-**Status: in place when I left**
+**My thinking.** These are two questions, not one. "Were you at work?" needs a clock. "What did you do?" needs a short form. Each question got its own tool, and one list joined the answers.
 
-Moved external sharing from personal drives to a managed site with expiring links and an audit trail. The steps stayed the same for the people doing the sharing.
+**What I did**
+- Set up clock-in, a short end-of-day form, and automated flows that write one row per person per day.
+- Built it for one office first, then reused the same pattern for the others.
 
-`SharePoint Online` `Microsoft Purview`
+**A fault worth telling.** One office's reports stopped arriving. I checked the form, the flow and the list for weeks, and all of them worked. The person was using an old link. The real gap was that the system could not say "nothing arrived", so I added that.
 
-### Device management
-**Status: laptops running, phones in progress when I left**
+**Resources and time.** Teams Shifts, Microsoft Forms, Power Automate and SharePoint, at no extra cost. Live in the first two offices four weeks after I joined.
 
-Set up management for a small mixed fleet of laptops and phones, using a self-hosted open source tool and the free tools built into the phones. Priced the paid options first and wrote down the reasons for the decision.
+**Result.** One record per person per day, instead of a search through chat.
 
-`FleetDM` `Docker` `Let's Encrypt` `cloud VM`
+### 3. Safer file sharing
 
-### Company accounts and multi-factor authentication
-**Status: account migration done for the first offices, MFA planned but not rolled out**
+*In place when I left.*
 
-Moved staff onto company accounts, ordered the MFA rollout by risk, and built the case for it on published research.
+**Problem.** Staff shared files from personal drives. Links never expired, and nobody could see who had shared what.
 
-`Microsoft 365` `Entra ID`
+**My thinking.** People work around a rule that slows them down. So I kept the same clicks and changed what happens behind them.
 
-## Business operations
+**What I did.** Moved sharing to a managed site, made links view-only by default with an expiry date, and wrote down how to check who shared a file.
 
-### Setting up a company abroad
-**Status: company registered, later steps still open when I left**
+**Resources and time.** SharePoint Online and Microsoft Purview. September 2026.
 
-Coordinated formation, accounting and immigration filing in parallel, from comparing providers to registration. Turned the legal requirements into a working checklist and the open points into actions with owners.
+**Result.** Safer sharing, with no new steps for the team.
 
-### Choosing a supplier in another country
-**Status: recommendation made, contract not signed**
+### 4. Opening a company abroad
 
-Sent every firm the same company profile, then recalculated offers with different pricing models onto one basis so they could be compared fairly.
+*Company registered. Some later steps were still open when I left.*
 
-### Partner agreements
-**Status: standard agreement in use when I left**
+**Problem.** The business needed a company in another country. Registration, accounting and immigration paperwork all had to move at the same time.
 
-Replaced one-off terms with a standard agreement, and reviewed requested changes clause by clause.
+**My thinking.** Some steps were blocked by others. I separated what had to wait from what could start now, so one delay did not stop everything.
 
-### Work visa document checklist
-**Status: built and agreed**
+**What I did**
+- Compared providers for each service separately, instead of giving everything to one firm.
+- Turned the legal requirements into a working checklist.
+- Turned meetings with advisers into actions, each with an owner.
 
-Merged several checklists for the same visa into one, kept the real differences as listed exceptions, and moved the checks that disqualify a candidate to the first conversation.
+**Resources and time.** Outside legal and accounting firms, from August to November 2026, next to my other projects.
 
-### Social media posting procedure
-**Status: draft, not finalised**
+**Result.** The company was registered in November 2026.
 
-Wrote a phone-based posting guide and a tracker that separates "content is ready" from "content is live", so it is clear where something is stuck.
+## Skills, with proof
 
-## Tools
+| Skill | Where you can see it |
+|---|---|
+| Process analysis | Timed real tasks, and changed the plan because of the result (Project 1) |
+| Data cleaning and migration | One-way import with checks, backups and a log of unclear rows (Project 1) |
+| Automation without code | Forms and flows that write one row per person per day (Project 2) |
+| Troubleshooting | Followed a fault from the system to its real cause (Project 2) |
+| Getting people to use new tools | Introduced new tools in two offices first, then in the others (Project 2) |
+| Microsoft 365 administration and access control | Restricted lists, expiring links, sharing history (Projects 1 and 3) |
+| Coordination and vendor management | Several providers and workstreams in parallel (Project 4) |
+| Clear documentation | Decisions, guides and checklists others can follow (all projects) |
 
-Microsoft 365, SharePoint, Power Automate, Microsoft Forms, Teams, Entra ID, Excel, PnP PowerShell, Python, Azure AI Document Intelligence, FleetDM, Docker.
+**How I use AI.** I am not a developer. I set the rules, made the design decisions and checked the results. AI wrote the scripts. They run as a test by default, make a backup first, and log anything unclear.
+
+## Smaller projects
+
+| Project | What I did | Where it ended |
+|---|---|---|
+| Lead tracker | Rebuilt a spreadsheet people avoided into one simple sheet | In use |
+| Device management | Set up laptop and phone management with free and open source tools | Laptops done, phones in progress |
+| Company accounts | Moved staff to company accounts and planned multi-factor authentication | Accounts done in the first offices, authentication not rolled out |
+| Supplier choice abroad | Put offers with different pricing on the same basis to compare them | Recommendation made, not signed |
+| Partner agreements | Replaced one-off terms with a standard agreement | In use |
+| Work visa checklist | Merged several checklists into one and listed the real exceptions | Built and agreed |
+| Reading data from scans | Tested Azure AI on scanned documents and priced it | Pilot only |
+| Social media procedure | Wrote a posting guide and tracker | Draft only |
 
 ---
 
