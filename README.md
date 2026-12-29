@@ -114,4 +114,4 @@ Microsoft 365, SharePoint, Power Automate, Microsoft Forms, Teams, Entra ID, Exc
 
 ---
 
-*This page describes my own work and experience. It is not published, reviewed or endorsed by any employer or partner. It contains no company documents, data or code. Product names belong to their owners.*
+*Disclaimer: this is a case study I made about my own work, for my portfolio. It is not an official document of any company I worked for.*
